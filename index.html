@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>상하이 여행</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="desktop">
+  <div class="finder-window" role="application" aria-label="Finder 창">
+    <header class="window-titlebar">
+      <div class="traffic-lights" aria-hidden="true">
+        <span class="traffic traffic--close" title="닫기"></span>
+        <span class="traffic traffic--min" title="최소화"></span>
+        <span class="traffic traffic--zoom" title="최대화"></span>
+      </div>
+      <div class="window-title-wrap">
+        <span class="window-title-icon" aria-hidden="true">📁</span>
+        <span class="window-title">상하이 여행</span>
+      </div>
+    </header>
+
+    <div class="finder">
+      <aside class="finder-sidebar">
+        <div class="sidebar-group">
+          <div class="sidebar-label">즐겨찾기</div>
+          <nav class="sidebar-nav">
+            <button type="button" class="sidebar-item" disabled>
+              <span class="sidebar-icon sf-symbol" aria-hidden="true">⌂</span>
+              AirDrop
+            </button>
+            <button type="button" class="sidebar-item" disabled>
+              <span class="sidebar-icon sf-symbol" aria-hidden="true">◷</span>
+              최근 항목
+            </button>
+            <button type="button" class="sidebar-item" disabled>
+              <span class="sidebar-icon sf-symbol" aria-hidden="true">□</span>
+              응용 프로그램
+            </button>
+            <button type="button" class="sidebar-item" disabled>
+              <span class="sidebar-icon sf-symbol" aria-hidden="true">▣</span>
+              바탕화면
+            </button>
+            <button type="button" class="sidebar-item" disabled>
+              <span class="sidebar-icon" aria-hidden="true">📄</span>
+              문서
+            </button>
+          </nav>
+        </div>
+        <div class="sidebar-rule" role="presentation"></div>
+        <div class="sidebar-group">
+          <div class="sidebar-label">위치</div>
+          <nav class="sidebar-nav">
+            <button type="button" class="sidebar-item is-active">
+              <span class="sidebar-accent" aria-hidden="true"></span>
+              <span class="sidebar-icon" aria-hidden="true">🗂️</span>
+              상하이 여행
+            </button>
+          </nav>
+        </div>
+        <div class="sidebar-rule" role="presentation"></div>
+        <div class="sidebar-group sidebar-group--tags">
+          <div class="sidebar-label">태그</div>
+          <ul class="tag-list">
+            <li><span class="tag-dot tag-dot--red"></span> 상하이</li>
+            <li><span class="tag-dot tag-dot--gray"></span> 2026</li>
+            <li><span class="tag-dot tag-dot--gray"></span> with my sis</li>
+          </ul>
+        </div>
+      </aside>
+
+      <div class="finder-main">
+        <header class="finder-toolbar">
+          <div class="toolbar-left">
+            <div class="nav-segmented" role="group" aria-label="탐색">
+              <button type="button" class="seg-btn" aria-label="뒤로" disabled>‹</button>
+              <button type="button" class="seg-btn" aria-label="앞으로" disabled>›</button>
+            </div>
+          </div>
+          <div class="toolbar-right">
+            <button type="button" class="tool-icon-btn" id="shuffleBtn" title="아이콘 위치 다시 섞기" aria-label="위치 다시 섞기">
+              <span class="shuffle-glyph" aria-hidden="true">↻</span>
+            </button>
+            <div class="toolbar-divider" role="presentation"></div>
+            <div class="view-toggle" role="group" aria-label="보기 방식">
+              <button type="button" class="view-btn is-pressed" title="아이콘" aria-pressed="true" disabled>▦</button>
+              <button type="button" class="view-btn" title="목록" disabled>☰</button>
+              <button type="button" class="view-btn" title="열" disabled>☷</button>
+            </div>
+            <div class="toolbar-search" role="search">
+              <span class="toolbar-search-icon" aria-hidden="true">⌕</span>
+              <input
+                type="search"
+                class="toolbar-search-input"
+                placeholder="검색"
+                tabindex="-1"
+                readonly
+                aria-hidden="true"
+              />
+            </div>
+          </div>
+        </header>
+
+        <div class="finder-content-wrap">
+          <div class="finder-content" id="collageRoot" aria-label="사진 콜라주"></div>
+          <p class="finder-empty" id="emptyMsg" hidden>사진을 불러오지 못했습니다. <code>assets/manifest.json</code> 과 이미지를 확인하세요.</p>
+        </div>
+
+        <footer class="finder-statusbar">
+          <span class="statusbar-left" id="statusCount">항목 불러오는 중…</span>
+          <span class="statusbar-right">아이콘 보기</span>
+        </footer>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
